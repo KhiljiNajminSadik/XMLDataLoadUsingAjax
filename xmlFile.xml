@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Collage>
+    
+    <Student>
+        <RollNo>1</RollNo>
+        <Name>Mira Kumari</Name>
+        <Age>21</Age>
+        <Marks>89</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>2</RollNo>
+        <Name>Rahul Sharma</Name>
+        <Age>22</Age>
+        <Marks>76</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>3</RollNo>
+        <Name>Anjali Verma</Name>
+        <Age>20</Age>
+        <Marks>82</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>4</RollNo>
+        <Name>Amit Patel</Name>
+        <Age>23</Age>
+        <Marks>68</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>5</RollNo>
+        <Name>Priya Singh</Name>
+        <Age>21</Age>
+        <Marks>91</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>6</RollNo>
+        <Name>Ravi Kumar</Name>
+        <Age>22</Age>
+        <Marks>74</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>7</RollNo>
+        <Name>Sneha Joshi</Name>
+        <Age>20</Age>
+        <Marks>88</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>8</RollNo>
+        <Name>Vikas Yadav</Name>
+        <Age>23</Age>
+        <Marks>67</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>9</RollNo>
+        <Name>Neha Gupta</Name>
+        <Age>21</Age>
+        <Marks>80</Marks>
+    </Student>
+
+    <Student>
+        <RollNo>10</RollNo>
+        <Name>Arjun Mehta</Name>
+        <Age>22</Age>
+        <Marks>85</Marks>
+    </Student>
+
+  
+
+</Collage>
